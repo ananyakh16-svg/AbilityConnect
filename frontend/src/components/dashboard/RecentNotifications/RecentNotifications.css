@@ -1,0 +1,153 @@
+.notifications{
+
+    margin:40px 30px;
+
+}
+
+.notification-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:20px;
+
+}
+
+.notification-header h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.notification-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:#111827;
+
+    border:1px solid #1f2937;
+
+    border-radius:18px;
+
+    padding:18px 24px;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+
+}
+
+.notification-card:hover{
+
+    border-color:#2563eb;
+
+    transform:translateY(-3px);
+
+}
+
+.notification-icon{
+
+    width:55px;
+
+    height:55px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#1e293b;
+
+}
+
+.notification-content{
+
+    flex:1;
+
+}
+
+.notification-content h4{
+
+    color:white;
+
+    margin-bottom:5px;
+
+}
+
+.notification-content p{
+
+    color:#cbd5e1;
+
+    margin-bottom:8px;
+
+}
+
+.notification-content span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
+
+.accepted{
+
+    color:#22c55e;
+
+}
+
+.completed{
+
+    color:#3b82f6;
+
+}
+
+.pending{
+
+    color:#f59e0b;
+
+}
+
+.rejected{
+
+    color:#ef4444;
+
+}
+
+.notification-empty{
+
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    color:#9ca3af;
+
+    text-align:center;
+
+}

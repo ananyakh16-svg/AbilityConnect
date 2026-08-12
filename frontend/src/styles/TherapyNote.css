@@ -1,0 +1,105 @@
+.therapy-note-page {
+    width: min(100%, 900px);
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.therapy-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 16px;
+    padding: 0;
+    color: #bfc6e8;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.therapy-back:hover { color: #ffffff; }
+
+.therapy-note-panel {
+    padding: 28px;
+    background: #1b1d36;
+    border: 1px solid #34375e;
+    border-radius: 8px;
+}
+
+.therapy-note-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #34375e;
+}
+
+.therapy-note-icon {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    color: #dbeafe;
+    background: #2b4d8d;
+    border-radius: 8px;
+}
+
+.therapy-note-heading h1 { margin: 0; color: #ffffff; font-size: 23px; }
+.therapy-note-heading p { margin: 4px 0 0; color: #aeb5d1; }
+.therapy-note-panel label { display: block; margin-bottom: 8px; color: #e8ebff; font-weight: 700; }
+
+.therapy-note-panel textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px;
+    color: #f8f9ff;
+    font: inherit;
+    line-height: 1.55;
+    resize: vertical;
+    background: #242744;
+    border: 1px solid #454a75;
+    border-radius: 6px;
+    outline: none;
+}
+
+.therapy-note-panel textarea:focus { border-color: #6b8cff; box-shadow: 0 0 0 2px #243f73; }
+
+.therapy-note-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.therapy-note-panel input {
+    box-sizing: border-box; width: 100%; margin-top: 8px; padding: 11px; color: #f8f9ff;
+    font: inherit; background: #242744; border: 1px solid #454a75; border-radius: 6px; outline: none;
+}
+.therapy-note-panel > label { margin-top: 16px; }
+.therapy-note-counter { margin-top: 7px; color: #aeb5d1; font-size: 13px; }
+.therapy-note-actions { display: flex; gap: 10px; margin-top: 18px; }
+.therapy-preview { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 10px 14px; color: #dbeafe; background: transparent; border: 1px solid #5b83c9; border-radius: 6px; cursor: pointer; }
+.therapy-note-preview { margin-top: 20px; padding: 18px; color: #e8ebff; background: #242744; border: 1px solid #454a75; border-radius: 6px; white-space: pre-wrap; }
+.therapy-note-preview h2 { margin-top: 0; font-size: 18px; }
+
+.therapy-save {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 42px;
+    margin-top: 18px;
+    padding: 10px 14px;
+    color: #ffffff;
+    background: #2563eb;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.therapy-save:hover:not(:disabled) { background: #1d4ed8; }
+.therapy-save:disabled { opacity: 0.65; cursor: not-allowed; }
+.therapy-note-state { color: #bfc6e8; }
+.therapy-note-error, .therapy-note-success { padding: 11px 12px; margin: 0 0 16px; border-radius: 6px; }
+.therapy-note-error { color: #fecaca; background: #4b2532; border: 1px solid #a04b5a; }
+.therapy-note-success { color: #bbf7d0; background: #1f5a3d; border: 1px solid #3c8a60; }
+.therapy-note-content { margin: 0; color: #e8ebff; line-height: 1.65; white-space: pre-wrap; }
+
+@media (max-width: 640px) {
+    .therapy-note-page { padding: 20px; }
+    .therapy-note-panel { padding: 20px; }
+    .therapy-note-form-grid { grid-template-columns: 1fr; }
+}

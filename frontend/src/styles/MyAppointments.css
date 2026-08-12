@@ -1,0 +1,108 @@
+.appointments-page{
+    padding:30px;
+}
+
+.empty-message{
+    color:white;
+    font-size:18px;
+}
+
+.appointment-card{
+    background:#1f2937;
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+.appointment-card h2{
+    margin-bottom:15px;
+}
+
+.status{
+    padding:5px 10px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.status.pending{
+    background:#facc15;
+    color:black;
+}
+
+.status.accepted{
+    background:#22c55e;
+    color:white;
+}
+
+.status.rejected{
+    background:#ef4444;
+    color:white;
+}
+
+.view-therapy-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    color: #dbeafe;
+    background: #2b4d8d;
+    border: 1px solid #5b83c9;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.view-therapy-note:hover {
+    background: #243f73;
+}
+.service-type{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:10px 0;
+    color:#ffffff;
+}
+
+.home-address{
+    display:flex;
+    align-items:flex-start;
+    gap:8px;
+    color:#cbd5e1;
+    line-height:1.5;
+    margin-bottom:10px;
+}
+
+.appointment-card p{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.status{
+    margin-left:8px;
+    padding:4px 10px;
+    border-radius:5px;
+    text-transform:capitalize;
+    font-weight:600;
+}
+
+.status.pending{
+    background:#624f16;
+    color:#fde68a;
+}
+
+.status.accepted{
+    background:#1f5a3d;
+    color:#bbf7d0;
+}
+
+.status.completed{
+    background:#1e526d;
+    color:#bae6fd;
+}
+
+.status.rejected,
+.status.cancelled{
+    background:#6b2936;
+    color:#fecaca;
+}

@@ -1,0 +1,436 @@
+.register-page {
+
+    min-height:100vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 20px;
+
+    background:
+    radial-gradient(circle at top left, #164e63, transparent 35%),
+    linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #082f49
+    );
+
+    box-sizing:border-box;
+
+}
+
+
+
+/* CARD */
+
+.register-box {
+
+    width:100%;
+    max-width:520px;
+
+    padding:45px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:28px;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,0.45);
+
+    text-align:center;
+
+}
+
+
+
+/* LOGO AREA */
+
+.register-box img {
+
+    width:75px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* HEADING */
+
+
+.register-box h1 {
+
+    color:white;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.subtitle {
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* FORM */
+
+
+.register-form {
+
+    text-align:left;
+
+}
+
+
+
+.form-group {
+
+    margin-bottom:18px;
+
+}
+
+
+
+.form-group label {
+
+    color:#e2e8f0;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:7px;
+
+    display:block;
+
+}
+
+
+
+.form-group input {
+
+
+    width:100%;
+
+    padding:14px 16px;
+
+    box-sizing:border-box;
+
+
+    background:
+    rgba(255,255,255,0.08);
+
+
+    border:
+
+    1px solid rgba(255,255,255,0.2);
+
+
+    border-radius:14px;
+
+
+    color:white;
+
+
+    outline:none;
+
+    font-size:15px;
+
+
+    transition:.3s;
+
+}
+
+
+
+.form-group input::placeholder {
+
+    color:#94a3b8;
+
+}
+
+
+
+.form-group input:focus {
+
+
+    border-color:#22d3ee;
+
+
+    box-shadow:
+    0 0 15px rgba(34,211,238,.3);
+
+
+}
+
+
+
+/* ROLE */
+
+
+.role-title {
+
+    color:white;
+
+    text-align:center;
+
+    margin:30px 0 15px;
+
+    font-size:18px;
+
+}
+
+
+
+.role-selection {
+
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+
+.role-box {
+
+
+    flex:1;
+
+    padding:22px 15px;
+
+
+    background:
+
+    rgba(255,255,255,.06);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.15);
+
+
+    border-radius:20px;
+
+
+    cursor:pointer;
+
+
+    text-align:center;
+
+
+    transition:.3s;
+
+}
+
+
+
+.role-box svg {
+
+
+    color:#22d3ee;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.role-box h4 {
+
+
+    color:white;
+
+    margin:8px 0;
+
+}
+
+
+
+.role-box p {
+
+
+    color:#cbd5e1;
+
+    font-size:12px;
+
+    line-height:1.5;
+
+}
+
+
+
+.role-box:hover {
+
+
+    transform:translateY(-5px);
+
+
+    border-color:#22d3ee;
+
+
+}
+
+
+
+.selected-role {
+
+
+    background:
+
+    rgba(34,211,238,.15);
+
+
+    border-color:#22d3ee;
+
+
+    box-shadow:
+
+    0 0 25px rgba(34,211,238,.2);
+
+
+}
+
+
+
+/* BUTTON */
+
+
+.register-btn {
+
+
+    width:100%;
+
+
+    margin-top:25px;
+
+
+    padding:15px;
+
+
+    border:none;
+
+
+    border-radius:15px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #06b6d4,
+        #2563eb
+    );
+
+
+    color:white;
+
+
+    font-size:16px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.register-btn:hover {
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+
+    0 12px 30px rgba(37,99,235,.4);
+
+
+}
+
+
+
+
+/* LOGIN */
+
+
+.login-text {
+
+
+    margin-top:25px;
+
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+.login-text span {
+
+
+    color:#22d3ee;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+    margin-left:5px;
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.register-box {
+
+    padding:30px 22px;
+
+}
+
+
+
+.role-selection {
+
+    flex-direction:column;
+
+}
+
+
+}

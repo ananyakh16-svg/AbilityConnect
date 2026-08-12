@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #F8FAFC;
+}
+
+.welcome-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-card {
+    width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Scoped heading */
+.welcome-card h1 {
+    color: #4F46E5;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+/* Scoped paragraph */
+.welcome-card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #4F46E5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #4338CA;
+}
+
+.secondary-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: white;
+    border: 2px solid #4F46E5;
+    color: #4F46E5;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: #F3F4F6;
+}
+
+.guest {
+    margin-top: 25px;
+    color: #666;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guest:hover {
+    color: #4F46E5;
+}

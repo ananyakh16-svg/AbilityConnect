@@ -1,0 +1,209 @@
+/* ================================
+   CREATE POST
+================================ */
+
+.create-post {
+    width: 100%;
+    max-width: 1100px;
+
+    padding: 28px;
+
+    background: rgba(30, 41, 59, 0.88);
+
+    border: 1px solid rgba(148, 163, 184, 0.18);
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.25);
+
+    box-sizing: border-box;
+}
+
+
+/* Heading */
+
+.create-post h2 {
+    margin: 0 0 22px;
+
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+
+/* ================================
+   TEXTAREA
+================================ */
+
+.create-post textarea {
+    width: 100%;
+    min-height: 150px;
+
+    padding: 18px;
+
+    box-sizing: border-box;
+
+    resize: vertical;
+
+    background: #111827;
+
+    color: #f8fafc;
+
+    border: 1px solid #334155;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    transition: 0.2s;
+}
+
+
+.create-post textarea::placeholder {
+    color: #64748b;
+}
+
+
+.create-post textarea:focus {
+    border-color: #60a5fa;
+
+    box-shadow:
+        0 0 0 3px rgba(96, 165, 250, 0.12);
+}
+
+
+/* ================================
+   BOTTOM AREA
+================================ */
+
+.create-post-bottom {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 20px;
+}
+
+
+/* ================================
+   CATEGORY SELECT
+================================ */
+
+.create-post select {
+    min-width: 165px;
+
+    padding: 12px 16px;
+
+    background: #111827;
+
+    color: #f8fafc;
+
+    border: 1px solid #334155;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+.create-post select:focus {
+    border-color: #60a5fa;
+}
+
+
+/* ================================
+   CREATE BUTTON
+================================ */
+
+.create-post button {
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #3b82f6,
+        #2563eb
+    );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.create-post button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+
+.create-post button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* ================================
+   ERROR
+================================ */
+
+.create-post-error {
+    margin-top: 15px;
+
+    color: #f87171;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .create-post {
+        padding: 20px;
+    }
+
+    .create-post-bottom {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 15px;
+    }
+
+    .create-post select,
+    .create-post button {
+        width: 100%;
+    }
+}

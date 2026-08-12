@@ -1,0 +1,199 @@
+.cta-section{
+
+    padding:120px 8%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563EB,
+        #4F46E5,
+        #7C3AED
+    );
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Decorative circles */
+
+.cta-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    top:-220px;
+
+    left:-180px;
+
+}
+
+.cta-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    bottom:-170px;
+
+    right:-120px;
+
+}
+
+.cta-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.cta-content span{
+
+    letter-spacing:2px;
+
+    font-weight:700;
+
+    color:#BFDBFE;
+
+}
+
+.cta-content h2{
+
+    font-size:52px;
+
+    margin:25px 0;
+
+    line-height:1.2;
+
+}
+
+.cta-content p{
+
+    font-size:19px;
+
+    color:#E2E8F0;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:45px;
+
+}
+
+.cta-primary{
+
+    padding:18px 36px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:white;
+
+    color:#2563EB;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cta-primary:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.cta-secondary{
+
+    padding:18px 36px;
+
+    border:2px solid rgba(255,255,255,.35);
+
+    border-radius:16px;
+
+    background:transparent;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cta-secondary:hover{
+
+    background:rgba(255,255,255,.1);
+
+}
+
+@media(max-width:768px){
+
+.cta-content h2{
+
+    font-size:36px;
+
+}
+
+.cta-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+}

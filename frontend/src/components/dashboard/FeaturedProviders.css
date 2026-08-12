@@ -1,0 +1,112 @@
+.providers{
+
+    margin-top:70px;
+
+}
+
+.providers h2{
+
+    text-align:center;
+    font-size:32px;
+    color:#1e293b;
+
+}
+
+.providers-subtitle{
+
+    text-align:center;
+    color:#64748b;
+    margin:15px 0 40px;
+
+}
+
+.providers-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+.provider-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.provider-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.provider-avatar{
+
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.role{
+
+    display:block;
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+}
+
+.rating{
+
+    margin:18px 0;
+
+}
+
+.view-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}

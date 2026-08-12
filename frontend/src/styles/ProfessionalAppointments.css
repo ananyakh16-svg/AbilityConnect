@@ -1,0 +1,176 @@
+.professional-appointments {
+    padding: 32px;
+}
+
+.professional-appointments-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.professional-appointments-heading h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 26px;
+}
+
+.professional-appointments-heading p,
+.appointment-empty {
+    margin: 6px 0 0;
+    color: #aeb5d1;
+}
+
+.professional-appointments-heading > span {
+    padding: 7px 10px;
+    color: #c7d2fe;
+    font-size: 14px;
+    background: #282b50;
+    border: 1px solid #454a75;
+    border-radius: 6px;
+}
+
+.professional-appointments-list {
+    display: grid;
+    gap: 12px;
+}
+
+.professional-appointment-card {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) auto auto;
+    align-items: center;
+    gap: 22px;
+    padding: 18px 20px;
+    background: #1b1d36;
+    border: 1px solid #34375e;
+    border-radius: 8px;
+}
+
+.appointment-patient,
+.appointment-patient p,
+.appointment-details,
+.appointment-actions {
+    display: flex;
+    align-items: center;
+}
+
+.appointment-patient {
+    gap: 12px;
+}
+
+.patient-avatar {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    color: #c7d2fe;
+    background: #30345d;
+    border-radius: 50%;
+}
+
+.appointment-patient h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.appointment-patient p {
+    gap: 6px;
+    margin: 5px 0 0;
+    color: #aeb5d1;
+    font-size: 13px;
+}
+
+.appointment-details {
+    gap: 12px;
+    color: #c7cce8;
+    font-size: 14px;
+}
+
+.appointment-details > span:first-child {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.appointment-status {
+    padding: 5px 9px;
+    color: #d8def9;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: capitalize;
+    background: #3a3f61;
+    border-radius: 5px;
+}
+
+.appointment-status.pending { color: #fde68a; background: #624f16; }
+.appointment-status.accepted { color: #bbf7d0; background: #1f5a3d; }
+.appointment-status.rejected,
+.appointment-status.cancelled { color: #fecaca; background: #6b2936; }
+.appointment-status.completed { color: #bae6fd; background: #1e526d; }
+
+.appointment-actions {
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.appointment-actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.accept-appointment { color: #ffffff; background: #167245; }
+.accept-appointment:hover { background: #145d3a; }
+.complete-appointment { color: #ffffff; background: #2563eb; }
+.complete-appointment:hover { background: #1d4ed8; }
+.reject-appointment { color: #fecaca; background: transparent; border-color: #a04b5a !important; }
+.reject-appointment:hover { background: #4b2532; }
+.therapy-note-action { color: #dbeafe; background: #2b4d8d; }
+.therapy-note-action:hover { background: #243f73; }
+.appointment-actions button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.appointment-error {
+    margin: 0 0 16px;
+    padding: 12px;
+    color: #fecaca;
+    background: #4b2532;
+    border: 1px solid #a04b5a;
+    border-radius: 6px;
+}
+
+.appointment-reason {
+    grid-column: 1 / -1;
+    margin: -10px 0 0 52px;
+    color: #aeb5d1;
+    font-size: 14px;
+}
+
+@media (max-width: 860px) {
+    .professional-appointment-card { grid-template-columns: 1fr; gap: 14px; }
+    .appointment-actions { justify-content: flex-start; }
+    .appointment-reason { margin: -4px 0 0; }
+}
+
+@media (max-width: 640px) {
+    .professional-appointments { padding: 20px; }
+    .professional-appointments-heading { align-items: flex-start; flex-direction: column; }
+    .appointment-details { flex-wrap: wrap; }
+}
+.service-type{
+    margin-top:10px;
+    color:#fff;
+}
+
+.home-address-display{
+    margin-top:8px;
+    color:#cbd5e1;
+    font-size:14px;
+    line-height:1.5;
+}

@@ -1,0 +1,185 @@
+.navbar{
+
+
+backdrop-filter:blur(20px);
+
+background:rgba(15,23,42,.75);
+
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 70px;
+
+    
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+/* =======================
+   Logo
+======================= */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo-circle{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #7C3AED
+    );
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+
+}
+
+.logo-text h2{
+
+    margin:0;
+
+    color:white;
+
+    font-size:22px;
+
+}
+
+.logo-text p{
+
+    margin-top:4px;
+
+    color:#94A3B8;
+
+    font-size:13px;
+
+}
+
+/* =======================
+   Navigation
+======================= */
+
+.nav-links{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#CBD5E1;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:white;
+
+}
+
+/* =======================
+   Buttons
+======================= */
+
+.nav-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.login-btn{
+
+    text-decoration:none;
+
+    padding:12px 24px;
+
+    border-radius:14px;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.register-btn{
+
+    text-decoration:none;
+
+    padding:12px 24px;
+
+    border-radius:14px;
+
+    color:white;
+
+    font-weight:600;
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #7C3AED
+    );
+
+    transition:.3s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 30px rgba(37,99,235,.35);
+
+}

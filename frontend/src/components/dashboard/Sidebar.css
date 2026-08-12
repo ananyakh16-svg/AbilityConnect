@@ -1,0 +1,255 @@
+.sidebar{
+
+    width:280px;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:30px 20px;
+
+    background:rgba(15,23,42,.85);
+
+    backdrop-filter:blur(18px);
+
+    border-right:1px solid rgba(255,255,255,.12);
+
+}
+
+/* ======================
+   LOGO
+====================== */
+
+.logo-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:45px;
+
+}
+
+.logo-circle{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #7C3AED
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+
+}
+
+.logo-text h2{
+
+    color:white;
+
+    font-size:22px;
+
+    margin:0;
+
+}
+
+.logo-text p{
+
+    color:#94A3B8;
+
+    font-size:13px;
+
+    margin-top:4px;
+
+}
+
+/* ======================
+   MENU
+====================== */
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    flex:1;
+
+}
+
+.menu-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 18px;
+
+    border-radius:16px;
+
+    color:#CBD5E1;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.menu-item:hover{
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+.menu-item.active{
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #7C3AED
+    );
+
+    color:white;
+
+    box-shadow:0 15px 30px rgba(37,99,235,.35);
+
+}
+
+.menu-item svg{
+
+    flex-shrink:0;
+
+}
+
+/* ======================
+   USER CARD
+====================== */
+
+.user-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    margin-top:25px;
+
+    margin-bottom:18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.user-card img{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(255,255,255,.30);
+
+}
+
+.user-card h4{
+
+    color:white;
+
+    margin:0;
+
+    font-size:16px;
+
+}
+
+.user-card p{
+
+    color:#94A3B8;
+
+    margin-top:4px;
+
+    font-size:13px;
+
+}
+
+/* ======================
+   LOGOUT
+====================== */
+
+.logout-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:rgba(239,68,68,.15);
+
+    color:#FCA5A5;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    background:#EF4444;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}

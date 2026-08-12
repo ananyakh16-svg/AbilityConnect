@@ -1,0 +1,20 @@
+.dashboard {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #0F172A,
+        #1E1B4B,
+        #312E81
+    );
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+
+    background: transparent;
+}

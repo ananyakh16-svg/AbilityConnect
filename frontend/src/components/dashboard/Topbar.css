@@ -1,0 +1,477 @@
+/* ===========================
+   TOPBAR
+=========================== */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 28px;
+
+    margin:30px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    width:420px;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    background:transparent;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.search-box input::placeholder{
+
+    color:rgba(255,255,255,.70);
+
+}
+
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.topbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+
+/* ===========================
+   NOTIFICATION BUTTON
+=========================== */
+
+.notification-btn{
+
+    position:relative;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.10);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.notification-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.notification-dot{
+
+    position:absolute;
+
+    top:10px;
+
+    right:11px;
+
+    width:10px;
+
+    height:10px;
+
+    background:#EF4444;
+
+    border-radius:50%;
+
+    border:2px solid white;
+
+}
+
+
+/* ===========================
+   PROFILE
+=========================== */
+
+.profile-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:10px 16px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.profile-section:hover{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.profile-section img{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(255,255,255,.40);
+
+}
+
+.profile-section h4{
+
+    margin:0;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+.profile-section p{
+
+    margin:0;
+
+    color:rgba(255,255,255,.70);
+
+    font-size:13px;
+
+}
+
+.profile-section svg{
+
+    color:white;
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .topbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+}
+/* ===========================
+   TOPBAR NAVIGATION LINKS
+=========================== */
+
+.topbar-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-left:20px;
+
+}
+
+
+.topbar-links button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:transparent;
+
+    border:none;
+
+    color:#CBD5E1;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    padding:10px 14px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    white-space:nowrap;
+
+}
+
+
+.topbar-links button svg{
+
+    color:#94A3B8;
+
+    transition:.3s;
+
+}
+
+
+.topbar-links button:hover{
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    transform:translateY(-2px);
+
+}
+
+
+.topbar-links button:hover svg{
+
+    color:white;
+
+}
+
+
+/* ===========================
+   PROFILE SECTION
+=========================== */
+
+.profile-section{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:10px 16px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.profile-section:hover{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+
+.profile-dropdown{
+
+    position:absolute;
+
+    top:75px;
+
+    right:0;
+
+    width:200px;
+
+    background:white;
+
+    border-radius:14px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    overflow:hidden;
+
+    z-index:999;
+
+}
+
+
+.profile-dropdown button{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:14px 18px;
+
+    border:none;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    color:#334155;
+
+    transition:.25s;
+
+}
+
+
+.profile-dropdown button:hover{
+
+    background:#f3f7ff;
+
+    color:#2563eb;
+
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1200px){
+
+    .topbar-links{
+
+        gap:5px;
+
+        margin-left:10px;
+
+    }
+
+
+    .topbar-links button{
+
+        padding:8px;
+
+        font-size:13px;
+
+    }
+
+}
+
+
+
+@media(max-width:900px){
+
+    .topbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+
+    .topbar-links{
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+}

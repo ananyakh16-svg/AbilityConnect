@@ -1,0 +1,219 @@
+.recommended-section{
+
+    margin:40px 30px;
+
+}
+
+.recommended-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.recommended-header h2{
+
+    color:white;
+
+    font-size:28px;
+
+    margin-bottom:5px;
+
+}
+
+.recommended-header p{
+
+    color:#9ca3af;
+
+}
+
+.view-all-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.view-all-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.recommended-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+}
+
+.recommended-card{
+
+    background:#111827;
+
+    border:1px solid #1f2937;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    transition:.3s;
+
+}
+
+.recommended-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#2563eb;
+
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.recommended-avatar{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.recommended-card h3{
+
+    color:white;
+
+    margin-bottom:6px;
+
+}
+
+.specialization{
+
+    color:#60a5fa;
+
+    margin-bottom:20px;
+
+}
+
+.recommended-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.recommended-details span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#d1d5db;
+
+}
+
+.recommended-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.profile-btn{
+
+    flex:1;
+
+    background:transparent;
+
+    border:1px solid #374151;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.profile-btn:hover{
+
+    border-color:#2563eb;
+
+}
+
+.book-btn{
+
+    flex:1;
+
+    background:#2563eb;
+
+    border:none;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.book-btn:hover{
+
+    background:#1d4ed8;
+
+}

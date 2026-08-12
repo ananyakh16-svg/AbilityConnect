@@ -1,0 +1,817 @@
+/* =========================================
+   ACCESSIBLE PLACES PAGE
+   ABILITYCONNECT DARK NAVY THEME
+========================================= */
+
+.accessible-page {
+    min-height: 100vh;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #07152f 0%,
+        #0b1f42 45%,
+        #102d59 100%
+    );
+    color: #ffffff;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.accessible-header {
+    margin-bottom: 28px;
+}
+
+.accessible-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.accessible-header p {
+    margin-top: 8px;
+    color: #aebed8;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.accessible-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 14px;
+    padding: 8px 10px 8px 16px;
+
+    margin-bottom: 20px;
+
+    backdrop-filter: blur(12px);
+}
+
+.accessible-search > svg {
+    color: #65a9ff;
+}
+
+.accessible-search input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+.accessible-search input::placeholder {
+    color: #8295b5;
+}
+
+.search-button {
+    border: none;
+
+    background: linear-gradient(
+        135deg,
+        #2878d8,
+        #4598ff
+    );
+
+    color: white;
+
+    padding: 11px 22px;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.search-button:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 18px rgba(54, 143, 255, 0.35);
+}
+
+.clear-search {
+    border: none;
+    background: transparent;
+
+    color: #8da2c3;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* =========================================
+   FILTER BAR
+========================================= */
+
+.filter-bar {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+}
+
+
+/* FILTER SELECT */
+
+.filter-select {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    min-width: 190px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 10px;
+
+    padding: 0 12px;
+
+    color: #9fc7ff;
+
+    backdrop-filter: blur(10px);
+}
+
+.filter-select select {
+    flex: 1;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    padding: 11px 4px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.filter-select select option {
+    background: #0b1f42;
+
+    color: white;
+}
+
+
+/* ACCESSIBILITY BUTTON */
+
+.advanced-filter-btn {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    padding: 11px 15px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.advanced-filter-btn:hover {
+    background: rgba(67, 145, 255, 0.18);
+
+    border-color: #3f91ff;
+}
+
+.advanced-filter-btn span {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 22px;
+
+    height: 22px;
+
+    padding: 0 6px;
+
+    border-radius: 20px;
+
+    background: #3289ef;
+
+    color: white;
+
+    font-size: 12px;
+}
+
+
+/* CLEAR FILTER */
+
+.clear-filter-btn {
+    border: none;
+
+    background: transparent;
+
+    color: #ff8f9b;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ADVANCED FILTERS
+========================================= */
+
+.advanced-filters {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    padding: 24px;
+
+    margin-bottom: 25px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 16px;
+
+    backdrop-filter: blur(15px);
+}
+
+.advanced-filters h3 {
+    margin: 0 0 16px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+}
+
+.checkbox-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 13px;
+}
+
+.checkbox-grid label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: #b9c8df;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.checkbox-grid input {
+    width: 16px;
+
+    height: 16px;
+
+    accent-color: #398cff;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   RESULTS HEADER
+========================================= */
+
+.results-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin: 28px 0 18px;
+}
+
+.results-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+.results-header span {
+    color: #8fa4c3;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   PLACE GRID
+========================================= */
+
+.places-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   PLACE CARD
+========================================= */
+
+.place-card {
+    position: relative;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.09),
+            rgba(255, 255, 255, 0.035)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 18px;
+
+    padding: 21px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.20);
+
+    backdrop-filter: blur(15px);
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(66, 151, 255, 0.55);
+
+    box-shadow:
+        0 14px 35px rgba(0, 0, 0, 0.30),
+        0 0 20px rgba(45, 132, 240, 0.10);
+}
+
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.place-card-top {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 17px;
+}
+
+.place-icon {
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1767c2,
+            #398fff
+        );
+
+    color: white;
+
+    box-shadow:
+        0 6px 15px rgba(36, 123, 230, 0.3);
+}
+
+
+/* CATEGORY */
+
+.place-category {
+    font-size: 11px;
+
+    font-weight: 600;
+
+    color: #8ec4ff;
+
+    background: rgba(58, 142, 240, 0.13);
+
+    border: 1px solid rgba(71, 151, 255, 0.18);
+
+    border-radius: 20px;
+
+    padding: 6px 10px;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   NAME
+========================================= */
+
+.place-card h3 {
+    margin: 0 0 10px;
+
+    font-size: 19px;
+
+    color: #ffffff;
+
+    line-height: 1.35;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.place-description {
+    margin: 0 0 17px;
+
+    color: #9fb1cb;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   PLACE INFO
+========================================= */
+
+.place-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 11px;
+
+    margin-bottom: 18px;
+}
+
+.place-info > div {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    color: #a9bad3;
+
+    font-size: 13px;
+
+    line-height: 1.45;
+}
+
+.place-info svg {
+    flex-shrink: 0;
+
+    color: #55a4ff;
+
+    margin-top: 1px;
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.place-services,
+.place-accessibility {
+    margin-top: 17px;
+}
+
+.place-services h4,
+.place-accessibility h4 {
+    margin: 0 0 10px;
+
+    color: #dce9fa;
+
+    font-size: 13px;
+}
+
+.tag-list {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+}
+
+.tag-list span {
+    background: rgba(72, 145, 232, 0.12);
+
+    border: 1px solid rgba(72, 145, 232, 0.16);
+
+    color: #a8d0ff;
+
+    padding: 6px 9px;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+}
+
+
+/* ACCESSIBILITY TAGS */
+
+.accessibility-tags span {
+    background: rgba(51, 185, 125, 0.10);
+
+    border-color: rgba(51, 185, 125, 0.16);
+
+    color: #7ee0b0;
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.place-actions {
+    display: flex;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    margin-top: 20px;
+
+    padding-top: 16px;
+}
+
+.place-action {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    color: #b9d7fa;
+
+    padding: 8px 11px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.place-action:hover {
+    background: rgba(52, 137, 236, 0.18);
+
+    border-color: rgba(65, 149, 255, 0.35);
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   LOADING / EMPTY / ERROR
+========================================= */
+
+.accessible-state {
+    min-height: 280px;
+
+    background: rgba(255, 255, 255, 0.055);
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    border-radius: 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    color: #8fa6c6;
+
+    padding: 30px;
+
+    backdrop-filter: blur(12px);
+}
+
+.accessible-state svg {
+    color: #4d9cff;
+}
+
+.accessible-state h3 {
+    margin: 15px 0 6px;
+
+    color: #ffffff;
+}
+
+.accessible-state p {
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* ERROR */
+
+.accessible-state.error {
+    color: #ff9ca5;
+}
+
+.accessible-state.error h3 {
+    color: #ffb2b9;
+}
+
+.accessible-state button {
+    margin-top: 16px;
+
+    border: none;
+
+    background: linear-gradient(
+        135deg,
+        #2878d8,
+        #4598ff
+    );
+
+    color: white;
+
+    padding: 9px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   LOADING SPINNER
+========================================= */
+
+.loading-spinner {
+    width: 36px;
+
+    height: 36px;
+
+    border: 4px solid rgba(255, 255, 255, 0.12);
+
+    border-top-color: #4095ff;
+
+    border-radius: 50%;
+
+    animation:
+        accessible-spin 0.8s linear infinite;
+}
+
+@keyframes accessible-spin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .places-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .accessible-page {
+        padding: 20px;
+    }
+
+    .advanced-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .checkbox-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .accessible-page {
+        padding: 15px;
+    }
+
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .accessible-search {
+        flex-wrap: wrap;
+    }
+
+    .accessible-search input {
+        min-width: 120px;
+    }
+
+    .search-button {
+        width: 100%;
+    }
+
+    .filter-select {
+        width: 100%;
+    }
+
+    .advanced-filter-btn {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+}

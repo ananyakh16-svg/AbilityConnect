@@ -1,0 +1,138 @@
+.provider-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+/* HERO */
+
+.profile-hero {
+    background: linear-gradient(135deg, #2563eb, #7c3aed, #06b6d4);
+    border-radius: 24px;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+
+.provider-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    border: 3px solid rgba(255,255,255,0.35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.profile-hero h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.profile-hero p {
+    margin: 8px 0 18px;
+    opacity: .9;
+    font-size: 17px;
+}
+
+/* META */
+
+.provider-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.provider-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,.12);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* CARDS */
+
+.info-card {
+    background: #1B1D36;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.info-card h2 {
+    color: white;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+}
+
+.info-card p {
+    color: #CBD5E1;
+    line-height: 1.8;
+}
+
+.info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-card li {
+    color: #CBD5E1;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,.05);
+}
+
+.info-card li:last-child {
+    border-bottom: none;
+}
+
+/* BUTTON */
+
+.book-now-btn {
+    align-self: flex-end;
+    border: none;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 15px 32px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.book-now-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.25);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .profile-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .provider-meta {
+        justify-content: center;
+    }
+
+    .book-now-btn {
+        width: 100%;
+    }
+
+}

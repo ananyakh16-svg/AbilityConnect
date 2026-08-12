@@ -1,0 +1,256 @@
+.profile-page{
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+/* Banner */
+
+.profile-banner{
+    background:linear-gradient(135deg,#2563eb,#7c3aed,#06b6d4);
+    border-radius:25px;
+    padding:40px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    color:white;
+}
+
+.profile-avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:3px solid rgba(255,255,255,.35);
+}
+
+.profile-info h1{
+    margin:0;
+    font-size:38px;
+}
+
+.profile-info p{
+    margin-top:8px;
+    opacity:.9;
+    font-size:18px;
+}
+
+/* Button */
+
+.edit-profile-btn{
+    margin-top:20px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:white;
+    color:#2563eb;
+    border:none;
+    padding:12px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.edit-profile-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* Cards */
+
+.profile-card{
+    background:#1E2340;
+    border-radius:22px;
+    padding:28px;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.profile-card h2{
+    color:white;
+    margin-bottom:25px;
+}
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+/* Info */
+
+.info-box{
+    background:#2A3156;
+    padding:20px;
+    border-radius:16px;
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+    color:white;
+    transition:.3s;
+}
+
+.info-box:hover{
+    transform:translateY(-4px);
+}
+
+.info-box svg{
+    color:#60A5FA;
+}
+
+.info-box span{
+    font-size:13px;
+    color:#CBD5E1;
+}
+
+.info-box h4{
+    margin-top:5px;
+    font-size:17px;
+    font-weight:600;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.profile-banner{
+    flex-direction:column;
+    text-align:center;
+}
+
+.profile-avatar{
+    width:100px;
+    height:100px;
+}
+
+.profile-info h1{
+    font-size:30px;
+}
+
+.profile-page{
+    padding:20px;
+}
+
+}
+/* ===========================
+   Edit Profile Modal
+=========================== */
+
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+    backdrop-filter:blur(6px);
+}
+
+.edit-modal{
+    width:500px;
+    max-width:90%;
+    background:#1E2340;
+    border-radius:24px;
+    padding:30px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+    animation:popup .3s ease;
+}
+
+@keyframes popup{
+    from{
+        opacity:0;
+        transform:scale(.9);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.edit-modal h2{
+    color:white;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.edit-modal input,
+.edit-modal textarea{
+    width:100%;
+    margin-bottom:18px;
+    padding:14px 16px;
+    border:none;
+    border-radius:12px;
+    background:#2A3156;
+    color:white;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+    box-sizing:border-box;
+}
+
+.edit-modal textarea{
+    resize:none;
+    min-height:90px;
+}
+
+.edit-modal input:focus,
+.edit-modal textarea:focus{
+    border:1px solid #60A5FA;
+    box-shadow:0 0 0 3px rgba(96,165,250,.2);
+}
+
+.edit-modal input::placeholder,
+.edit-modal textarea::placeholder{
+    color:#CBD5E1;
+}
+
+.modal-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:10px;
+}
+
+.cancel-btn,
+.save-btn{
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.cancel-btn{
+    background:#374151;
+    color:white;
+}
+
+.cancel-btn:hover{
+    background:#4B5563;
+}
+
+.save-btn{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+}
+
+.save-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    color:#CBD5E1;
+    font-size:14px;
+    margin-bottom:8px;
+}

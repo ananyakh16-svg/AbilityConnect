@@ -1,0 +1,236 @@
+/* ===========================
+   STATISTICS SECTION
+=========================== */
+
+.statistics{
+
+    margin:20px;
+
+}
+
+/* ===========================
+   SECTION HEADER
+=========================== */
+
+.section-header{
+
+    margin-bottom:12px;
+
+}
+
+.section-header h2{
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    margin-bottom:3px;
+
+}
+
+.section-header p{
+
+    color:rgba(255,255,255,.75);
+
+    font-size:13px;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+
+    gap:10px;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.stat-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.95);
+
+    border-radius:12px;
+
+    padding:12px;
+
+    box-shadow:
+    0 18px 35px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 30px 50px rgba(0,0,0,.22);
+
+}
+
+/* Decorative top line */
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #2563EB,
+        #7C3AED,
+        #06B6D4
+    );
+
+}
+
+/* ===========================
+   ICON
+=========================== */
+
+.stat-icon{
+
+    width:32px;
+
+    height:32px;
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #7C3AED
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    margin-bottom:8px;
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,.35);
+
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+.stat-card h3{
+
+    margin:0;
+
+    font-size:15px;
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+.stat-card h4{
+
+    margin:3px 0 2px;
+
+    color:#334155;
+
+    font-size:11px;
+
+    font-weight:600;
+
+}
+
+.stat-card span{
+
+    display:inline-block;
+
+    margin-top:3px;
+
+    color:#22C55E;
+
+    font-size:10px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* Different card colors */
+
+.stat-1{
+    border-top:5px solid #2563EB;
+}
+
+.stat-2{
+    border-top:5px solid #10B981;
+}
+
+.stat-3{
+    border-top:5px solid #F59E0B;
+}
+
+.stat-4{
+    border-top:5px solid #8B5CF6;
+}
+
+/* Matching icon backgrounds */
+
+.stat-1 .stat-icon{
+    background:linear-gradient(135deg,#2563EB,#60A5FA);
+}
+
+.stat-2 .stat-icon{
+    background:linear-gradient(135deg,#10B981,#34D399);
+}
+
+.stat-3 .stat-icon{
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+}
+
+.stat-4 .stat-icon{
+    background:linear-gradient(135deg,#8B5CF6,#A78BFA);
+}

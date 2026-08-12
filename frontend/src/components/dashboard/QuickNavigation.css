@@ -1,0 +1,72 @@
+.quick-navigation{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin:25px 30px;
+
+}
+
+.quick-navigation button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#1E2340;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:14px 20px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.quick-navigation button:hover{
+
+    background:#2563EB;
+
+    transform:translateY(-3px);
+
+}
+.quick-navigation{
+
+    position: sticky;
+
+    top: 80px;
+
+    z-index: 100;
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin:25px 30px;
+
+    padding:15px;
+
+    background:#111827;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
